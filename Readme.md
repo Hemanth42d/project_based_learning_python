@@ -4,11 +4,11 @@ A collection of 21 Python projects built as part of my journey to learn Python t
 
 ## About
 
-This repository contains various Python projects that I've developed to strengthen my programming skills and understanding of Python concepts. Each project focuses on different aspects of Python programming.
+This repository contains various Python projects that I've developed to strengthen my programming skills and understanding of Python concepts. The projects range from easy beginner-level exercises focusing on Python fundamentals to more advanced applications, showcasing progressive learning.
 
 ## Projects
 
-This repository includes 21 different Python projects, each designed to explore and practice specific programming concepts and techniques.
+This repository includes 21 different Python projects, ranging from beginner-friendly exercises to advanced applications. Each project is designed to explore and practice specific programming concepts and techniques as I progress through my learning journey.
 
 ## Purpose
 
