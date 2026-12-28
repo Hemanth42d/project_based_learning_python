@@ -15,6 +15,7 @@ symbols_count = {
     'D': 8
 }
 
+
 symbols_values = {
     'A': 5,
     'B': 4,
